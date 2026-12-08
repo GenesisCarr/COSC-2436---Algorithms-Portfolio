@@ -1,10 +1,7 @@
 # Lab Report — Chapter 5: Hash Tables
 
-*Complete both sections and commit this file with your code.*
-
 ## Test Results
 
-*Paste your cache hit/miss output and your collision comparison.*
 ```
 MISS: http://site.test/home
 Contents of http://site.test/home
