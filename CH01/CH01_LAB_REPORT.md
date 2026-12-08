@@ -5,7 +5,7 @@
 ## Test Results
 
 *Paste your printed step counts and describe what your growth chart shows.*
-
+```
 9
 10
 9
@@ -42,7 +42,7 @@
 19
 10
 11
-
+```
 The growth chart shows that linear search grows much faster than binary search. As the list gets bigger, linear search has to check many more items, while binary search only adds a few more steps. For example, at 1,000,000 items, linear search took 1,000,000 steps while binary search only took 19 steps. This happens because binary search removes about half of the remaining list with each guess.
 
 ## Reflection Questions
