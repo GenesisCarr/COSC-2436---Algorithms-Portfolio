@@ -1,10 +1,7 @@
 # Lab Report — Chapter 10: Greedy Algorithms
 
-*Complete both sections and commit this file with your code.*
-
 ## Test Results
 
-*Paste your scheduling result, both knapsack answers side by side, your set cover, and your subset counts.*
 ```
 Part 1: Scheduled classes
 [('Art', 9.0, 10.0), ('Math', 10.0, 11.0), ('Music', 11.0, 12.0)]
